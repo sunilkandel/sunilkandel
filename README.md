@@ -76,19 +76,6 @@ I enjoy exploring the infrastructure that powers applications.
 
 ---
 
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sunilkandel&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunilkandel&layout=compact&theme=github_dark&hide_border=true" width="40%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sunilkandel&theme=github-dark-blue&hide_border=true" />
-</p>
-
----
-
 ## Let's Connect
 
 I'm open to backend development internships,
