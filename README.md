@@ -1,81 +1,65 @@
-## Hi there 👋
 
 # Sunil Kandel
 
-**Backend Development | Linux | Cloud & Networking**
+**Python Developer | Django | Backend Development**
 
-I'm a developer from Nepal with an interest in backend development,
-system infrastructure, networking and cybersecurity.
+I'm a developer from Nepal focused on building backend applications
+using Python and Django. I'm interested in API development, database
+management, application security and building reliable software systems.
 
-Currently focusing on Python and Django while developing a deeper
-understanding of how software systems are built, deployed, secured
-and maintained.
+Beyond development, I enjoy working with Linux and exploring cloud
+infrastructure and networking.
 
-[Portfolio](https://cybersunil.me) · [GitHub](https://github.com/sunilkandel)
+[Portfolio](https://cybersunil.me)
 
----
+## Technical Stack
 
-### Technical Stack
-
-**Languages**
+### Backend Development
 
 ![Python](https://img.shields.io/badge/Python-121212?style=flat-square&logo=python)
-![Java](https://img.shields.io/badge/Java-121212?style=flat-square&logo=openjdk)
-![C%23](https://img.shields.io/badge/C%23-121212?style=flat-square&logo=dotnet)
-
-**Frameworks**
-
 ![Django](https://img.shields.io/badge/Django-121212?style=flat-square&logo=django)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-121212?style=flat-square&logo=dotnet)
 
-**Systems & Tools**
+### Development Tools
 
-![Linux](https://img.shields.io/badge/Linux-121212?style=flat-square&logo=linux)
 ![Git](https://img.shields.io/badge/Git-121212?style=flat-square&logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-121212?style=flat-square&logo=github)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-121212?style=flat-square&logo=ubuntu)
+![Linux](https://img.shields.io/badge/Linux-121212?style=flat-square&logo=linux)
+
+### Infrastructure & Cloud
+
 ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-121212?style=flat-square&logo=oracle)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-121212?style=flat-square&logo=ubuntu)
 
----
+## Currently Working On
 
-### Currently Exploring
+- Strengthening Python programming fundamentals.
+- Building backend applications with Django.
+- Learning REST API development and integration.
+- Understanding database design and Django ORM.
+- Exploring authentication, authorization and backend security.
+- Learning application deployment and cloud infrastructure.
 
-- Python and Django backend development
-- REST API development
-- Database design and ORM
+## Technical Interests
+
+- Backend engineering
+- API development
+- Database architecture
+- Software security
 - Linux system administration
-- Cloud infrastructure and application deployment
-- Networking and cybersecurity fundamentals
+- Cloud infrastructure
 
-### Projects
+## Projects
 
-- [Personal Portfolio](https://cybersunil.me) — Personal developer website.
-- Python projects and academic software development projects.
-- Hands-on Linux, networking and cloud infrastructure experiments.
+### Personal Portfolio
 
-### Development Philosophy
+A personal developer website showcasing my projects,
+technical interests and development journey.
 
-I believe in understanding how technology works beneath the surface,
-building practical solutions, and continuously improving through
-experimentation and documentation.
+[Visit Portfolio](https://cybersunil.me)
 
----
+## Connect
 
-Open to internship opportunities, technical collaboration and learning
-from experienced developers.
+- Portfolio: [cybersunil.me](https://cybersunil.me)
 
-
-<!--
-**sunilkandel/sunilkandel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Open to Python and Django backend development internships,
+collaboration and professional growth.
